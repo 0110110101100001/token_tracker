@@ -220,7 +220,7 @@ Cache writes and reads are derived from the input rate: a 5-minute write costs
 read with its own `cache_read` rate per million tokens, which is there for
 Fable 5.1: its published cache-read price is $0.25 against a $10 input rate,
 a fortieth rather than a tenth, and a session that is mostly cache reads would
-otherwise be overcounted four times over on that model. Opus 5.5 uses it too:
+otherwise be overcounted four times over on that model. Opus 5.5 and 5.6 use it too:
 cache reads at $0.20 against a $4 input rate, a twentieth, which the tenth
 would count twice over; Sonnet 5.5 likewise, $0.10 against $2. Fable 5.2 as well: $0.20 against an $8 input rate, a
 fortieth again.
