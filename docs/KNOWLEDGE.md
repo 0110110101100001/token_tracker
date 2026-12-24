@@ -9,7 +9,8 @@
   takže po doplnění ceny se započtou i starší tahy, které jsou ještě v období
   daného řádku. Ověřeno: čtením `tally.py` a `cost_meter/summary.py`.
 - `claude-opus-5-6`: vstup $4, výstup $20, cache read $0.20 za milion tokenů,
-  stejně jako `claude-opus-5-5`. Ověřeno 2026-12-24:
+  stejně jako `claude-opus-5-5`. `claude-sonnet-5-6`: $2 / $10, cache read
+  $0.10, stejně jako `claude-sonnet-5-5`. Obojí ověřeno 2026-12-24:
   <https://platform.claude.com/docs/en/about-claude/pricing>, sekce
   „Model pricing“.
 - Na Linuxu padá 7 chyb v `test_kill.TestClassify` na
@@ -29,6 +30,5 @@ Zatím nic.
 
 ## Otevřené otázky a další krok
 
-- `claude-sonnet-5-6` v `pricing.json` chybí ($2 / $10, cache read $0.10).
 - Opravit `TestClassify`, aby na Linuxu prošel nebo se přeskočil.
 - Rychlý režim má dvojnásobné ceny, tabulka ho nerozlišuje.

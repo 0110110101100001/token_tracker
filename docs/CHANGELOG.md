@@ -8,6 +8,8 @@
 
 - `claude-opus-5-6` is included in pricing at $4 / $20 per million tokens,
   with cache reads at $0.20, so Opus 5.6 turns are counted.
+- `claude-sonnet-5-6` is included in pricing at $2 / $10 per million tokens,
+  with cache reads at $0.10.
 
 ## 3.4
 
